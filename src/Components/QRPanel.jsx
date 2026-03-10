@@ -9,8 +9,7 @@ function QRPanel({ url }) {
         <p className="eyebrow mb-2">Benzersiz QR</p>
         <h2 className="section-title mb-3">Kartını girişsiz paylaş</h2>
         <p className="text-secondary">
-          QR okutulduğunda kullanıcılar doğrudan herkese açık kartvizit sayfanı
-          görür.
+          QR okutulduğunda kullanıcılar doğrudan herkese açık kartvizit sayfanı görür.
         </p>
         <div className="qr-frame">
           <QRCodeSVG value={url || "Kartvizit hazırlanıyor"} size={180} />

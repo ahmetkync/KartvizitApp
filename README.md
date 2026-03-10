@@ -1,15 +1,15 @@
 # KartvizitApp
 
-React, Bootstrap ve Supabase kullanilarak hazirlanmis dijital kartvizit uygulamasi.
+React, Bootstrap ve Supabase kullanılarak hazırlanmış dijital kartvizit uygulaması.
 
-## Ozellikler
+## Özellikler
 
-- Supabase Auth ile kayit ve giris
-- Her kullanici icin benzersiz public kartvizit linki
-- QR kod ile girissiz profil goruntuleme
+- Supabase Auth ile kayıt ve giriş
+- Her kullanıcı için benzersiz public kartvizit linki
+- QR kod ile girişsiz profil görüntüleme
 - Profil bilgileri CRUD
-- Sosyal medya linkleri ekleme, listeleme, guncelleme ve silme
-- Netlify uyumlu SPA yonlendirmesi
+- Sosyal medya linkleri ekleme, listeleme, güncelleme ve silme
+- Netlify uyumlu SPA yönlendirmesi
 
 ## Kurulum
 
@@ -20,13 +20,13 @@ npm run dev
 
 ## Supabase
 
-1. Supabase SQL Editor icinde `supabase/schema.sql` icerigini calistir.
-2. Authentication bolumunde Email/Password girisini ac.
-3. Gerekirse e-posta dogrulamasini proje ihtiyacina gore ayarla.
+1. Supabase SQL Editor içinde `supabase/schema.sql` içeriğini çalıştır.
+2. Authentication bölümünde Email/Password girişini aç.
+3. Gerekirse e-posta doğrulamasını proje ihtiyacına göre ayarla.
 
-## Ortam Degiskenleri
+## Ortam Değişkenleri
 
-`.env.example` dosyasini baz al:
+`.env.example` dosyasını baz al:
 
 ```env
 VITE_SUPABASE_URL=your-project-url
@@ -37,4 +37,4 @@ VITE_SUPABASE_ANON_KEY=your-publishable-key
 
 - Build command: `npm run build`
 - Publish directory: `dist`
-- `public/_redirects` dosyasi SPA route'lari icin hazirdir.
+- `public/_redirects` dosyası SPA route'ları için hazırdır.

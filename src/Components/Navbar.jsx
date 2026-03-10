@@ -5,7 +5,7 @@ function Navbar({ email }) {
   const handleSignOut = async () => {
     await supabase.auth.signOut();
     clearStoredAuth();
-    window.location.href = "/auth";
+    window.location.href = "/kayit-ol";
   };
 
   return (

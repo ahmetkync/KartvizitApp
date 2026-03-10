@@ -110,8 +110,8 @@ function AuthForm() {
           {isRegisterMode ? "Hesabını oluştur" : "Kartvizitini yönet"}
         </h1>
         <p className="text-secondary mb-4">
-          Giriş yapan kullanıcılar kendi kartvizitini düzenler. Herkes QR veya
-          açık link ile kartviziti görüntüleyebilir.
+          Giriş yapan kullanıcılar kendi kartvizitini düzenler. Herkes QR veya açık
+          link ile kartviziti görüntüleyebilir.
         </p>
 
         <form onSubmit={handleSubmit} className="d-grid gap-3">

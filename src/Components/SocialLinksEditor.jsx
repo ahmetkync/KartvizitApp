@@ -72,16 +72,11 @@ function SocialLinksEditor({ links, onAdd, onUpdate, onDelete, onSaveLink, savin
 
         <div className="d-grid gap-3">
           {links.length ? null : (
-            <div className="alert alert-secondary mb-0">
-              Henüz sosyal medya eklenmedi.
-            </div>
+            <div className="alert alert-secondary mb-0">Henüz sosyal medya eklenmedi.</div>
           )}
 
           {links.map((link) => (
-            <div
-              key={link.id}
-              className="social-edit-row d-flex align-items-center gap-3"
-            >
+            <div key={link.id} className="social-edit-row d-flex align-items-center gap-3">
               <img className="social-edit-icon" src={link.icon_url} alt={link.label} />
               <div className="flex-grow-1">
                 <div className="fw-semibold">{link.label}</div>
